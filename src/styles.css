@@ -1,0 +1,295 @@
+body{
+    margin: 0%;
+    height: 100%;
+    width: 99%;
+}
+
+#mainContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    flex-wrap: wrap;
+    margin: 0%;
+    text-align: center;
+    white-space: pre-line;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#mainHeaderContainer{
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid grey;
+    border-radius: 50px;
+    width: 100%;
+    height: 100px;
+}
+
+#mainHeaderContainer header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#mainHeaderContainer header img{
+    width: 100px;
+    height: 100px;
+}
+
+#mainHeaderContainer header p{
+    font-weight: bolder;
+    font-size: 35px;
+}
+
+
+
+
+
+
+
+
+#mainNavContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 10px;
+}
+
+#mainNavContainer nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    box-sizing: content-box;
+}
+
+#mainNavContainer nav button{
+    border: none;
+    border-radius: 50px;
+    width: 650px;
+    height: 70px;
+    font-size: 30px;
+    font-weight: bolder;
+    color: lavenderblush;
+}
+
+#mainNavContainer nav #homeButton{
+    background: linear-gradient(rgb(82, 248, 82), rgb(240, 138, 155));
+}
+
+#mainNavContainer nav #menuButton{
+    background: linear-gradient(rgb(240, 138, 155), rgb(212, 44, 212));
+}
+
+#mainNavContainer nav #contactButton{
+    background: linear-gradient(rgb(212, 44, 212), rgb(82, 248, 82));
+}
+
+
+
+
+
+
+
+
+
+
+
+#mainContentContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    height: 700px;
+    border-top: 1px solid grey;
+    border-radius: 50px;
+    /* background-color: lavender; */
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+#homePageContentDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 97%;
+    height: 550px;
+}
+
+.homePageContentInnerDiv{
+    color: white;
+}
+
+#homePageContentInnerDiv1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 100px;
+    padding-top: 200px;
+    height: 200px;
+    font-family: Brush Script MT;
+}
+
+.homePageContentInnerPara1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 7em;
+    font-weight: bold;
+    margin: 0%;
+}
+
+.homePageContentInnerPara2{
+    font-size: 15em;
+    font-weight: bold;
+    margin-top: 10%;
+}
+
+#homePageContentInnerDiv2{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 40%;
+    height: 100%;
+}
+
+.homePageContentInnerParra1{
+    font-size: xxx-large;
+
+}
+
+.homePageContentInnerParra2{
+    font-size: xx-large;
+    
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#menuPageContentDiv{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width: 100%;
+    gap: 50px;
+    padding: 10px;
+    color: white;
+    font-size: 1.9em;
+}
+
+.menuPageContentInnerDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.menuPageContentInnerPara1,
+.menuPageContentInnerParra1,
+.menuPageContentInnerParrra1,
+.menuPageContentInnerParrrra1{
+    color: gold;
+    font-size: 2em;
+    margin: 0%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#contactPageContentDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 30px;
+    width: 95%;
+    color: white;
+    padding-left: 0px;
+    /* background: linear-gradient(lavender, cyan); */
+}
+
+.contactPageContentClassDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    width: 30%;
+    height: 650px;
+    color: whitesmoke;
+    font-size: xx-large;
+    font-family: Brush Script MT;
+}
+
+.contactPageContentPhonePara1,
+.contactPageContentSocialPara1,
+.contactPageContentEmailPara1{
+    color: pink;
+    font-size: 1.5em;
+}
